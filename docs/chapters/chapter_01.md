@@ -37,22 +37,23 @@ Go to settings and select `Collaborators and teams` under `Access` in the left s
 ### Go to settings and select `pages` in the left side menu
        
 <figure>
-<img src="../assets/images/settings-pages-02.png" width="800"/>
+<img src="../assets/images/settings-pages.png" width="800"/>
 </figure>
 
-1. click on `None`under Branch and select the `gh-pages` branch
-2. press `Save`
+1. under Build and deployment, set the source to `GitHub Actions`
 
- When the site is deployed, it will take a few minutes, a box on top will display the url to the live site.
+ When the site is deployed, a box on top will display the url to the live site. This will only happen after the `render page` workflow has run (see below). 
 
-### Go to settings and select Actions -> General in the left side menu
+### Go to Actions in the top menu -> General in the left side menu
 
 <figure>
-<img src="../assets/images/settings_actions.png" width="600"/>
+<img src="../assets/images/actions-workflow.png" width="800"/>
 </figure>
 
-1. at the top under `Actions permissions` check the option "Allow all actions and reusable workflows"     
-2. scroll down to `Workflow permissions`and check the options "Read and Write permissions" + "Allow GitHub Actions to create and approve pull requests"
+1. select the `render page` workflow in the left side menu
+2. click the `Run workflow` button
+
+Once the workflow has run succesfully it will be indicated by a green circle with a white checkmark. Now you can go back to the step above to check that the page has been deployed. 
 
 ### Add URL to About section of the repository
 
