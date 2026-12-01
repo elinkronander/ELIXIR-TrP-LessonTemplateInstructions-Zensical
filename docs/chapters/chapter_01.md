@@ -40,7 +40,7 @@ Go to settings and select `Collaborators and teams` under `Access` in the left s
 <img src="../assets/images/settings-pages.png" width="800"/>
 </figure>
 
-1. under Build and deployment, set the source to `GitHub Actions`
+1. Under Build and deployment, set the source to `GitHub Actions`
 
  When the site is deployed, a box on top will display the url to the live site. This will only happen after the `render page` workflow has run (see below). 
 
@@ -50,8 +50,8 @@ Go to settings and select `Collaborators and teams` under `Access` in the left s
 <img src="../assets/images/actions-workflow.png" width="800"/>
 </figure>
 
-1. select the `render page` workflow in the left side menu
-2. click the `Run workflow` button
+1. Select the `render page` workflow in the left side menu
+2. Click the `Run workflow` button
 
 Once the workflow has run succesfully it will be indicated by a green circle with a white checkmark. Now you can go back to the step above to check that the page has been deployed. 
 
@@ -62,11 +62,11 @@ Once the workflow has run succesfully it will be indicated by a green circle wit
   <img src="../assets/images/repo_about_settings01.png" width="800"/>
     </figure>
 2. In the pop-up `Edit repository details`: 
-    1. tick the `Use your GitHub Pages website` to automatically fill the Website URL
+    1. Tick the `Use your GitHub Pages website` to automatically fill the Website URL
     <figure>
   <img src="../assets/images/repo_about_settings02.png" width="600"/>
     </figure>
-    3. press `Save changes`
+    3. Click `Save changes`
 
 
 ### Update site name, repository name and url in the mkdocs.yml file
